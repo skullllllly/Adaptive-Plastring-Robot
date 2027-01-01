@@ -1,0 +1,555 @@
+﻿image,defect_id,confidence,area_pixels,centerline_length_pixels,mean_width_pixels,max_width_pixels,measurement_unit,severity,recommended_action
+111212-1.jpg,1,0.7291103005409241,2094,222.0,8.86,14.39,pixels,High,Major Plaster Repair
+111212-1.jpg,2,0.7065840363502502,4658,601.0,7.89,17.18,pixels,High,Major Plaster Repair
+111212-1.jpg,3,0.2853374779224396,2758,399.0,6.97,13.18,pixels,Medium,Minor Plaster Repair
+11125-1.jpg,1,0.7634716629981995,2598,459.0,5.76,11.59,pixels,Medium,Minor Plaster Repair
+11125-1.jpg,2,0.4731415808200836,454,106.0,4.51,6.39,pixels,Medium,Minor Plaster Repair
+11125-1.jpg,3,0.36387670040130615,4192,847.0,5.14,10.79,pixels,Medium,Minor Plaster Repair
+11125-1.jpg,4,0.26042628288269043,645,100.0,6.53,11.59,pixels,Medium,Minor Plaster Repair
+11125-1.jpg,5,0.2550946772098541,53,34.0,2.05,2.8,pixels,Low,Monitor
+11125-2.jpg,1,0.5438665747642517,2138,354.0,6.07,10.0,pixels,Medium,Minor Plaster Repair
+11125-2.jpg,2,0.5356233716011047,4171,615.0,6.96,12.79,pixels,Medium,Minor Plaster Repair
+11125-3.jpg,1,0.8360434770584106,325,80.0,4.09,6.39,pixels,Medium,Minor Plaster Repair
+11125-3.jpg,2,0.7111360430717468,1047,166.0,6.72,10.79,pixels,Medium,Minor Plaster Repair
+11125-3.jpg,3,0.6522893309593201,259,74.0,4.06,7.19,pixels,Medium,Minor Plaster Repair
+11125-3.jpg,4,0.5297070741653442,201,107.0,2.4,4.0,pixels,Low,Monitor
+11125-3.jpg,5,0.4965199828147888,602,220.0,3.07,6.0,pixels,Medium,Minor Plaster Repair
+11125-3.jpg,6,0.47806790471076965,121,42.0,3.24,4.39,pixels,Medium,Minor Plaster Repair
+11125-3.jpg,7,0.37558746337890625,176,62.0,3.17,6.0,pixels,Medium,Minor Plaster Repair
+11125-3.jpg,8,0.3754063546657562,249,128.0,2.49,6.0,pixels,Low,Monitor
+11125-3.jpg,9,0.2730143070220947,67,44.0,2.06,4.0,pixels,Low,Monitor
+11125-3.jpg,10,0.26930806040763855,82,25.0,3.1,4.39,pixels,Medium,Minor Plaster Repair
+11129.jpg,1,0.5613477230072021,3853,693.0,5.67,11.59,pixels,Medium,Minor Plaster Repair
+11142-1.jpg,1,0.7611709237098694,3980,979.0,4.42,11.59,pixels,Medium,Minor Plaster Repair
+11142-1.jpg,2,0.4811365604400635,778,138.0,5.71,9.99,pixels,Medium,Minor Plaster Repair
+11142-2.jpg,1,0.7008659243583679,4113,1032.0,4.32,12.79,pixels,Medium,Minor Plaster Repair
+11169-1.jpg,1,0.8790983557701111,3606,375.0,9.05,16.0,pixels,High,Major Plaster Repair
+11169-1.jpg,2,0.6990553140640259,1617,219.0,7.04,14.0,pixels,High,Major Plaster Repair
+11169-1.jpg,3,0.5500768423080444,1111,138.0,7.8,12.79,pixels,High,Major Plaster Repair
+11169-2.jpg,1,0.6593195796012878,4526,447.0,9.47,18.0,pixels,High,Major Plaster Repair
+11169-2.jpg,2,0.5496049523353577,438,52.0,7.41,11.59,pixels,High,Major Plaster Repair
+11171.jpg,1,0.510948121547699,211,64.0,3.52,4.39,pixels,Medium,Minor Plaster Repair
+11171.jpg,2,0.496003121137619,3317,460.0,7.06,15.18,pixels,High,Major Plaster Repair
+11171.jpg,3,0.47637102007865906,577,397.0,2.18,8.79,pixels,Low,Monitor
+11171.jpg,4,0.4056738317012787,3162,254.0,29.12,68.79,pixels,High,Major Plaster Repair
+11171.jpg,5,0.40135928988456726,220,37.0,5.47,8.0,pixels,Medium,Minor Plaster Repair
+11171.jpg,6,0.2757023572921753,3766,413.0,15.06,68.79,pixels,High,Major Plaster Repair
+11174.jpg,1,0.371194064617157,2404,529.0,4.71,8.0,pixels,Medium,Minor Plaster Repair
+11174.jpg,2,0.3389633893966675,3876,1020.0,4.27,14.39,pixels,Medium,Minor Plaster Repair
+11174.jpg,3,0.2922044098377228,113,54.0,2.63,4.39,pixels,Low,Monitor
+11194.jpg,1,0.6645153760910034,4165,662.0,6.5,15.18,pixels,Medium,Minor Plaster Repair
+11194.jpg,2,0.327716201543808,74,6.0,6.06,7.19,pixels,Medium,Minor Plaster Repair
+11215-1.jpg,1,0.5380700826644897,20737,1815.0,12.38,30.79,pixels,High,Major Plaster Repair
+11215-1.jpg,2,0.5161670446395874,5833,469.0,12.44,22.39,pixels,High,Major Plaster Repair
+11215-1.jpg,3,0.4543158710002899,10459,813.0,13.52,30.79,pixels,High,Major Plaster Repair
+11215-1.jpg,4,0.31357714533805847,5267,399.0,12.73,22.0,pixels,High,Major Plaster Repair
+11215-10.jpg,1,0.6001968383789062,12663,1484.0,8.82,20.0,pixels,High,Major Plaster Repair
+11215-11.jpg,1,0.742295503616333,849,134.0,9.7,20.0,pixels,High,Major Plaster Repair
+11215-11.jpg,2,0.7194107174873352,39199,1855.0,25.05,101.58,pixels,High,Major Plaster Repair
+11215-12.jpg,1,0.7266175746917725,13818,571.0,30.23,88.69,pixels,High,Major Plaster Repair
+11215-12.jpg,2,0.273465096950531,12317,1071.0,14.02,47.56,pixels,High,Major Plaster Repair
+11215-13.jpg,1,0.7180725336074829,26815,1446.0,20.02,89.88,pixels,High,Major Plaster Repair
+11215-13.jpg,2,0.31883543729782104,14191,1432.0,11.14,39.59,pixels,High,Major Plaster Repair
+11215-14.jpg,1,0.8797574043273926,32350,2890.0,11.85,90.68,pixels,High,Major Plaster Repair
+11215-14.jpg,2,0.6776647567749023,707,113.0,6.01,10.0,pixels,Medium,Minor Plaster Repair
+11215-14.jpg,3,0.39589229226112366,1523,120.0,13.3,21.18,pixels,High,Major Plaster Repair
+11215-14.jpg,4,0.3461867570877075,243,40.0,7.48,12.0,pixels,High,Major Plaster Repair
+11215-15.jpg,1,0.6868313550949097,30015,1488.0,23.56,123.51,pixels,High,Major Plaster Repair
+11215-15.jpg,2,0.6659258604049683,717,116.0,6.27,10.0,pixels,Medium,Minor Plaster Repair
+11215-15.jpg,3,0.5314936637878418,225,87.0,2.9,6.0,pixels,Low,Monitor
+11215-15.jpg,4,0.5002050399780273,145,39.0,3.53,5.6,pixels,Medium,Minor Plaster Repair
+11215-15.jpg,5,0.31437450647354126,112,26.0,4.31,6.0,pixels,Medium,Minor Plaster Repair
+11215-15.jpg,6,0.282763808965683,129,45.0,3.25,6.0,pixels,Medium,Minor Plaster Repair
+11215-15.jpg,7,0.2670004367828369,442,146.0,3.22,6.0,pixels,Medium,Minor Plaster Repair
+11215-2.jpg,1,0.7899871468544006,57256,1666.0,45.73,185.54,pixels,High,Major Plaster Repair
+11215-3.jpg,1,0.6088709235191345,10905,1017.0,10.77,24.0,pixels,High,Major Plaster Repair
+11215-3.jpg,2,0.27178269624710083,10504,964.0,11.73,24.0,pixels,High,Major Plaster Repair
+11215-4.jpg,1,0.8284074664115906,7361,660.0,11.02,19.18,pixels,High,Major Plaster Repair
+11215-5.jpg,1,0.7249659299850464,43833,2711.0,21.16,118.36,pixels,High,Major Plaster Repair
+11215-6.jpg,1,0.7539075613021851,14595,1465.0,10.14,30.39,pixels,High,Major Plaster Repair
+11215-7.jpg,1,0.7444958090782166,12535,1285.0,10.27,30.79,pixels,High,Major Plaster Repair
+11215-8.jpg,1,0.8887439370155334,4488,708.0,6.73,14.0,pixels,Medium,Minor Plaster Repair
+11215-8.jpg,2,0.6194644570350647,3772,434.0,8.39,18.39,pixels,High,Major Plaster Repair
+11215-8.jpg,3,0.38883885741233826,853,150.0,6.04,9.99,pixels,Medium,Minor Plaster Repair
+11215-9.jpg,1,0.7226442694664001,2061,272.0,7.53,15.18,pixels,High,Major Plaster Repair
+11215-9.jpg,2,0.6871939301490784,955,151.0,6.4,10.79,pixels,Medium,Minor Plaster Repair
+11215-9.jpg,3,0.58979731798172,5124,557.0,10.06,27.18,pixels,High,Major Plaster Repair
+11216.jpg,1,0.431852787733078,189,80.0,2.83,5.6,pixels,Low,Monitor
+11216.jpg,2,0.34028327465057373,3615,2105.0,2.48,14.0,pixels,Low,Monitor
+11216.jpg,3,0.305415540933609,53,33.0,2.15,2.8,pixels,Low,Monitor
+11216.jpg,4,0.2952401340007782,233,63.0,3.35,8.0,pixels,Medium,Minor Plaster Repair
+11217.jpg,1,0.6643467545509338,12955,6811.0,2.75,20.39,pixels,Low,Monitor
+11217.jpg,2,0.5382984280586243,173,58.0,3.84,8.0,pixels,Medium,Minor Plaster Repair
+11218-1.jpg,1,0.747231662273407,1515,95.0,14.59,22.4,pixels,High,Major Plaster Repair
+11218-1.jpg,2,0.6976975202560425,10829,630.0,18.27,44.39,pixels,High,Major Plaster Repair
+11218-2.jpg,1,0.7416300773620605,12342,724.0,16.79,39.54,pixels,High,Major Plaster Repair
+11218-3.jpg,1,0.755247950553894,8407,463.0,17.98,39.54,pixels,High,Major Plaster Repair
+11220-1.jpg,1,0.6129777431488037,3280,644.0,5.47,16.79,pixels,Medium,Minor Plaster Repair
+11220-1.jpg,2,0.569536566734314,663,104.0,6.05,12.0,pixels,Medium,Minor Plaster Repair
+11220-1.jpg,3,0.3642902076244354,98,40.0,2.89,4.39,pixels,Low,Monitor
+11220-1.jpg,4,0.2608799636363983,92,21.0,4.36,6.39,pixels,Medium,Minor Plaster Repair
+11220-1.jpg,5,0.2588959336280823,80,20.0,3.9,4.39,pixels,Medium,Minor Plaster Repair
+11222-1.jpg,1,0.5577714443206787,2978,623.0,5.15,10.79,pixels,Medium,Minor Plaster Repair
+11222-1.jpg,2,0.4473954737186432,4990,826.0,6.28,14.39,pixels,Medium,Minor Plaster Repair
+11222-1.jpg,3,0.297471821308136,3900,538.0,7.48,14.39,pixels,High,Major Plaster Repair
+11222-2.jpg,1,0.6941140294075012,3706,463.0,7.99,13.18,pixels,High,Major Plaster Repair
+11222-3.jpg,1,0.8107325434684753,3579,462.0,7.97,14.0,pixels,High,Major Plaster Repair
+11222-3.jpg,2,0.7991093993186951,143,40.0,3.58,6.0,pixels,Medium,Minor Plaster Repair
+11222-3.jpg,3,0.6177008748054504,289,178.0,2.26,4.0,pixels,Low,Monitor
+11231-1.jpg,1,0.6849895715713501,23106,942.0,25.22,54.79,pixels,High,Major Plaster Repair
+11231-1.jpg,2,0.4602358341217041,8404,349.0,23.82,47.54,pixels,High,Major Plaster Repair
+11231-2.jpg,1,0.6102579236030579,34081,2099.0,21.24,92.79,pixels,High,Major Plaster Repair
+11231-3.jpg,1,0.5842124819755554,2356,386.0,6.29,14.0,pixels,Medium,Minor Plaster Repair
+11231-4.jpg,1,0.7594990134239197,4015,195.0,24.69,45.97,pixels,High,Major Plaster Repair
+11231-4.jpg,2,0.6514790654182434,255,71.0,3.8,6.0,pixels,Medium,Minor Plaster Repair
+11231-4.jpg,3,0.5634739995002747,18827,1245.0,16.26,57.18,pixels,High,Major Plaster Repair
+11231-5.jpg,1,0.7034034729003906,2983,463.0,6.6,17.58,pixels,Medium,Minor Plaster Repair
+11231-5.jpg,2,0.32402363419532776,266,72.0,6.77,18.39,pixels,Medium,Minor Plaster Repair
+11231-6.jpg,1,0.8902655243873596,19455,463.0,40.72,56.76,pixels,High,Major Plaster Repair
+11231-6.jpg,2,0.8745526671409607,7776,366.0,21.96,40.75,pixels,High,Major Plaster Repair
+11231-7.jpg,1,0.8083107471466064,32622,1195.0,31.05,72.0,pixels,High,Major Plaster Repair
+11231-8.jpg,1,0.5697929263114929,11224,789.0,13.67,49.54,pixels,High,Major Plaster Repair
+11231-9.jpg,1,0.8748428225517273,14503,422.0,33.31,50.76,pixels,High,Major Plaster Repair
+11231-9.jpg,2,0.8695849776268005,7241,459.0,15.05,24.39,pixels,High,Major Plaster Repair
+11236-1.jpg,1,0.726818323135376,5128,480.0,10.5,27.18,pixels,High,Major Plaster Repair
+11236-1.jpg,2,0.6932680606842041,47,21.0,2.23,2.8,pixels,Low,Monitor
+11236-2.jpg,1,0.7183942794799805,3103,330.0,10.2,31.96,pixels,High,Major Plaster Repair
+11236-2.jpg,2,0.5584189295768738,3530,560.0,6.85,24.79,pixels,Medium,Minor Plaster Repair
+11236-2.jpg,3,0.5133247971534729,703,172.0,4.35,8.39,pixels,Medium,Minor Plaster Repair
+11236-2.jpg,4,0.48377466201782227,2804,355.0,8.25,23.58,pixels,High,Major Plaster Repair
+11236-3.jpg,1,0.6943199634552002,910,262.0,3.8,6.39,pixels,Medium,Minor Plaster Repair
+11236-3.jpg,2,0.4420546293258667,1163,354.0,3.72,9.99,pixels,Medium,Minor Plaster Repair
+11236-3.jpg,3,0.35255882143974304,172,81.0,2.57,6.0,pixels,Low,Monitor
+11236-3.jpg,4,0.3271653652191162,2573,382.0,7.06,14.0,pixels,High,Major Plaster Repair
+11236-4.jpg,1,0.8185101747512817,5846,646.0,9.32,31.58,pixels,High,Major Plaster Repair
+11236-4.jpg,2,0.5746604204177856,603,99.0,6.84,10.79,pixels,Medium,Minor Plaster Repair
+11236-5.jpg,1,0.7352462410926819,4655,568.0,8.36,11.59,pixels,High,Major Plaster Repair
+11236-6.jpg,1,0.8150508999824524,3423,681.0,5.55,11.59,pixels,Medium,Minor Plaster Repair
+11236-6.jpg,2,0.5925184488296509,4979,668.0,7.75,12.79,pixels,High,Major Plaster Repair
+11236-7.jpg,1,0.5717701315879822,2680,983.0,3.35,10.0,pixels,Medium,Minor Plaster Repair
+11239-1.jpg,1,0.45467904210090637,2213,349.0,6.47,9.99,pixels,Medium,Minor Plaster Repair
+11239-2.jpg,1,0.5837547183036804,3474,451.0,7.77,17.19,pixels,High,Major Plaster Repair
+11239-2.jpg,2,0.2770664095878601,2299,230.0,9.4,17.58,pixels,High,Major Plaster Repair
+11239-3.jpg,1,0.5871342420578003,3708,451.0,8.28,18.0,pixels,High,Major Plaster Repair
+11240-1.jpg,1,0.7634585499763489,9455,649.0,14.25,23.99,pixels,High,Major Plaster Repair
+11240-1.jpg,2,0.6593014001846313,240,51.0,4.47,7.19,pixels,Medium,Minor Plaster Repair
+11240-1.jpg,3,0.5235006809234619,4143,529.0,7.81,14.0,pixels,High,Major Plaster Repair
+11240-1.jpg,4,0.28188973665237427,88,23.0,3.3,4.39,pixels,Medium,Minor Plaster Repair
+11240-1.jpg,5,0.2632973790168762,3149,418.0,7.88,16.0,pixels,High,Major Plaster Repair
+11240-10.jpg,1,0.5508885979652405,5006,1362.0,4.08,14.39,pixels,Medium,Minor Plaster Repair
+11240-10.jpg,2,0.4406583607196808,573,170.0,3.76,7.19,pixels,Medium,Minor Plaster Repair
+11240-10.jpg,3,0.3433534502983093,74,22.0,3.54,4.39,pixels,Medium,Minor Plaster Repair
+11240-10.jpg,4,0.3361347019672394,650,130.0,4.87,8.39,pixels,Medium,Minor Plaster Repair
+11240-10.jpg,5,0.297076016664505,2741,454.0,6.15,14.0,pixels,Medium,Minor Plaster Repair
+11240-11.jpg,1,0.7059809565544128,809,159.0,5.16,8.39,pixels,Medium,Minor Plaster Repair
+11240-11.jpg,2,0.6523388624191284,542,128.0,4.51,6.39,pixels,Medium,Minor Plaster Repair
+11240-11.jpg,3,0.2749554514884949,793,195.0,4.47,7.19,pixels,Medium,Minor Plaster Repair
+11240-12.jpg,1,0.7809982895851135,276,69.0,4.49,6.39,pixels,Medium,Minor Plaster Repair
+11240-12.jpg,2,0.39633187651634216,461,272.0,2.45,6.39,pixels,Low,Monitor
+11240-12.jpg,3,0.3515651822090149,123,84.0,2.06,2.8,pixels,Low,Monitor
+11240-12.jpg,4,0.29025566577911377,386,173.0,2.86,7.19,pixels,Low,Monitor
+11240-2.jpg,1,0.896354615688324,1201,245.0,6.66,18.0,pixels,Medium,Minor Plaster Repair
+11240-2.jpg,2,0.7436642646789551,2524,289.0,8.76,14.79,pixels,High,Major Plaster Repair
+11240-2.jpg,3,0.5607421398162842,7550,583.0,12.45,28.0,pixels,High,Major Plaster Repair
+11240-3.jpg,1,0.7223736643791199,10639,894.0,11.99,28.78,pixels,High,Major Plaster Repair
+11240-4.jpg,1,0.6065653562545776,7823,646.0,12.01,28.36,pixels,High,Major Plaster Repair
+11240-5.jpg,1,0.7718222737312317,3369,304.0,10.84,18.0,pixels,High,Major Plaster Repair
+11240-5.jpg,2,0.5161911845207214,7715,661.0,11.82,28.36,pixels,High,Major Plaster Repair
+11240-5.jpg,3,0.5085182189941406,93,26.0,3.2,6.0,pixels,Medium,Minor Plaster Repair
+11240-5.jpg,4,0.4290309250354767,126,58.0,2.52,4.39,pixels,Low,Monitor
+11240-5.jpg,5,0.3347764313220978,143,67.0,2.62,4.39,pixels,Low,Monitor
+11240-5.jpg,6,0.33426764607429504,12,11.0,2.0,2.0,pixels,Low,Monitor
+11240-5.jpg,7,0.3306503891944885,188,44.0,3.99,6.0,pixels,Medium,Minor Plaster Repair
+11240-6.jpg,1,0.6179918646812439,12298,1123.0,11.0,28.0,pixels,High,Major Plaster Repair
+11240-6.jpg,2,0.31826308369636536,50,47.0,2.0,2.0,pixels,Low,Monitor
+11240-7.jpg,1,0.5968403816223145,6416,767.0,8.4,21.97,pixels,High,Major Plaster Repair
+11240-7.jpg,2,0.5132235288619995,132,27.0,4.86,7.19,pixels,Medium,Minor Plaster Repair
+11240-7.jpg,3,0.3688696622848511,427,150.0,3.25,8.0,pixels,Medium,Minor Plaster Repair
+11240-7.jpg,4,0.3186901807785034,6906,1073.0,6.77,21.97,pixels,Medium,Minor Plaster Repair
+11240-7.jpg,5,0.25659698247909546,881,152.0,6.58,15.59,pixels,Medium,Minor Plaster Repair
+11240-8.jpg,1,0.7411382794380188,912,127.0,9.24,20.38,pixels,High,Major Plaster Repair
+11240-8.jpg,2,0.6735912561416626,6347,826.0,7.87,21.58,pixels,High,Major Plaster Repair
+11240-8.jpg,3,0.5167206525802612,303,50.0,5.63,8.39,pixels,Medium,Minor Plaster Repair
+11240-8.jpg,4,0.46190837025642395,102,34.0,3.42,6.0,pixels,Medium,Minor Plaster Repair
+11240-8.jpg,5,0.42559972405433655,137,26.0,5.07,7.19,pixels,Medium,Minor Plaster Repair
+11240-8.jpg,6,0.3619895279407501,459,145.0,3.55,8.0,pixels,Medium,Minor Plaster Repair
+11240-9.jpg,1,0.8143540620803833,1926,229.0,7.53,21.58,pixels,High,Major Plaster Repair
+11240-9.jpg,2,0.569350004196167,154,39.0,4.65,6.39,pixels,Medium,Minor Plaster Repair
+11240-9.jpg,3,0.3943304419517517,6086,1328.0,5.19,21.18,pixels,Medium,Minor Plaster Repair
+11240-9.jpg,4,0.352230042219162,425,85.0,4.91,8.79,pixels,Medium,Minor Plaster Repair
+11240-9.jpg,5,0.3255087733268738,2715,430.0,6.24,12.39,pixels,Medium,Minor Plaster Repair
+11240-9.jpg,6,0.28905194997787476,585,135.0,4.59,7.19,pixels,Medium,Minor Plaster Repair
+11247-1.jpg,1,0.7295368909835815,2509,174.0,13.93,21.58,pixels,High,Major Plaster Repair
+11247-1.jpg,2,0.5685360431671143,841,73.0,10.05,15.59,pixels,High,Major Plaster Repair
+11247-1.jpg,3,0.47690215706825256,1962,116.0,16.86,22.79,pixels,High,Major Plaster Repair
+11247-10.jpg,1,0.727193295955658,1188,125.0,9.57,17.58,pixels,High,Major Plaster Repair
+11247-10.jpg,2,0.4941345453262329,1275,210.0,6.39,13.18,pixels,Medium,Minor Plaster Repair
+11247-10.jpg,3,0.4029817283153534,366,64.0,6.35,8.4,pixels,Medium,Minor Plaster Repair
+11247-12.jpg,1,0.400417685508728,462,57.0,6.2,9.99,pixels,Medium,Minor Plaster Repair
+11247-12.jpg,2,0.3950662612915039,607,129.0,4.76,8.79,pixels,Medium,Minor Plaster Repair
+11247-12.jpg,3,0.3058873116970062,208,17.0,8.51,9.99,pixels,High,Major Plaster Repair
+11247-2.jpg,1,0.7868077158927917,2275,150.0,13.95,19.58,pixels,High,Major Plaster Repair
+11247-2.jpg,2,0.74866783618927,3099,228.0,13.34,21.58,pixels,High,Major Plaster Repair
+11247-3.jpg,1,0.6657679080963135,2937,241.0,11.78,19.58,pixels,High,Major Plaster Repair
+11247-5.jpg,1,0.33417659997940063,752,90.0,7.58,18.0,pixels,High,Major Plaster Repair
+11247-5.jpg,2,0.28720688819885254,51,39.0,2.0,2.0,pixels,Low,Monitor
+11247-6.jpg,1,0.7590641975402832,2836,211.0,14.01,18.39,pixels,High,Major Plaster Repair
+11247-6.jpg,2,0.46623167395591736,1248,146.0,8.12,12.0,pixels,High,Major Plaster Repair
+11247-7.jpg,1,0.3871903717517853,1723,129.0,13.53,19.6,pixels,High,Major Plaster Repair
+11247-8.jpg,1,0.7020858526229858,3337,270.0,12.2,21.19,pixels,High,Major Plaster Repair
+11247-9.jpg,1,0.5181941390037537,614,92.0,6.55,9.99,pixels,Medium,Minor Plaster Repair
+11247-9.jpg,2,0.39020565152168274,362,61.0,9.53,18.0,pixels,High,Major Plaster Repair
+11248-1.jpg,1,0.7220935821533203,1442,416.0,3.72,7.19,pixels,Medium,Minor Plaster Repair
+11248-2.jpg,1,0.7656853795051575,2043,412.0,5.21,8.39,pixels,Medium,Minor Plaster Repair
+11248-3.jpg,1,0.6143597960472107,2704,449.0,6.22,13.18,pixels,Medium,Minor Plaster Repair
+11249-1.jpg,1,0.7006983757019043,8592,715.0,11.72,24.39,pixels,High,Major Plaster Repair
+11249-2.jpg,1,0.7094802260398865,9671,721.0,12.46,37.56,pixels,High,Major Plaster Repair
+11249-2.jpg,2,0.4992138147354126,52,43.0,2.0,2.0,pixels,Low,Monitor
+11249-3.jpg,1,0.6930403709411621,8591,724.0,11.61,30.76,pixels,High,Major Plaster Repair
+11249-4.jpg,1,0.6563916206359863,9807,684.0,13.84,33.6,pixels,High,Major Plaster Repair
+11249-5.jpg,1,0.6432849764823914,11299,643.0,17.46,43.15,pixels,High,Major Plaster Repair
+11249-6.jpg,1,0.8528712391853333,4870,491.0,10.15,21.18,pixels,High,Major Plaster Repair
+11249-7.jpg,1,0.666378915309906,1294,224.0,5.9,16.8,pixels,Medium,Minor Plaster Repair
+11249-7.jpg,2,0.5583427548408508,3255,524.0,6.36,17.18,pixels,Medium,Minor Plaster Repair
+11249-8.jpg,1,0.5201776027679443,5067,686.0,7.41,24.0,pixels,High,Major Plaster Repair
+11258-1.jpg,1,0.5023524761199951,5670,533.0,10.52,32.0,pixels,High,Major Plaster Repair
+11258-1.jpg,2,0.2988545596599579,23423,1367.0,20.14,68.0,pixels,High,Major Plaster Repair
+11258-2.jpg,1,0.7686007022857666,1112,205.0,6.01,11.2,pixels,Medium,Minor Plaster Repair
+11258-2.jpg,2,0.573427677154541,7041,692.0,10.57,32.0,pixels,High,Major Plaster Repair
+11258-2.jpg,3,0.5364875793457031,14294,1153.0,13.2,36.36,pixels,High,Major Plaster Repair
+11266-1.jpg,1,0.35754892230033875,5614,622.0,9.15,26.36,pixels,High,Major Plaster Repair
+11266-1.jpg,2,0.26884710788726807,4224,479.0,9.04,26.36,pixels,High,Major Plaster Repair
+11266-2.jpg,1,0.5208175182342529,4741,556.0,8.49,19.6,pixels,High,Major Plaster Repair
+11266-3.jpg,1,0.5808254480361938,5307,594.0,8.75,18.78,pixels,High,Major Plaster Repair
+11266-4.jpg,1,0.542755126953125,3216,355.0,8.79,15.18,pixels,High,Major Plaster Repair
+11266-4.jpg,2,0.4847637116909027,5241,995.0,5.68,15.18,pixels,Medium,Minor Plaster Repair
+11266-4.jpg,3,0.2794343829154968,1441,222.0,6.53,12.79,pixels,Medium,Minor Plaster Repair
+11266-5.jpg,1,0.6203022599220276,5535,588.0,9.21,16.79,pixels,High,Major Plaster Repair
+11267-1.jpg,1,0.6229035258293152,2641,381.0,6.79,21.97,pixels,Medium,Minor Plaster Repair
+11267-1.jpg,2,0.4313158690929413,234,55.0,4.48,7.19,pixels,Medium,Minor Plaster Repair
+11267-1.jpg,3,0.4252919554710388,279,42.0,6.57,8.79,pixels,Medium,Minor Plaster Repair
+11267-1.jpg,4,0.37471696734428406,909,236.0,4.11,7.19,pixels,Medium,Minor Plaster Repair
+11267-1.jpg,5,0.2813164293766022,328,60.0,7.41,12.0,pixels,High,Major Plaster Repair
+11267-2.jpg,1,0.4058625102043152,226,51.0,4.41,8.39,pixels,Medium,Minor Plaster Repair
+11267-2.jpg,2,0.401945561170578,289,39.0,6.52,9.99,pixels,Medium,Minor Plaster Repair
+11267-2.jpg,3,0.38239818811416626,637,119.0,5.43,9.99,pixels,Medium,Minor Plaster Repair
+11267-2.jpg,4,0.37951624393463135,807,100.0,9.22,18.0,pixels,High,Major Plaster Repair
+11267-2.jpg,5,0.3657510280609131,5074,791.0,6.57,21.58,pixels,Medium,Minor Plaster Repair
+11267-2.jpg,6,0.2537865936756134,146,51.0,3.31,4.0,pixels,Medium,Minor Plaster Repair
+11267-3.jpg,1,0.4700685441493988,1250,69.0,15.2,20.0,pixels,High,Major Plaster Repair
+11267-3.jpg,2,0.35657644271850586,3526,632.0,5.99,21.97,pixels,Medium,Minor Plaster Repair
+11267-3.jpg,3,0.31394708156585693,2760,207.0,12.14,20.0,pixels,High,Major Plaster Repair
+11267-4.jpg,1,0.41133496165275574,263,60.0,4.54,7.19,pixels,Medium,Minor Plaster Repair
+11267-4.jpg,2,0.377217561006546,3122,481.0,6.69,21.58,pixels,Medium,Minor Plaster Repair
+11267-4.jpg,3,0.331352561712265,1659,127.0,12.22,19.58,pixels,High,Major Plaster Repair
+11267-4.jpg,4,0.3130737245082855,3431,486.0,7.3,21.58,pixels,High,Major Plaster Repair
+11267-5.jpg,1,0.33473852276802063,240,51.0,4.44,7.19,pixels,Medium,Minor Plaster Repair
+11267-5.jpg,2,0.308083713054657,298,37.0,7.2,9.99,pixels,High,Major Plaster Repair
+11269-1.jpg,1,0.6900380849838257,235,127.0,2.38,4.0,pixels,Low,Monitor
+11269-1.jpg,2,0.6530051231384277,3937,511.0,7.7,16.0,pixels,High,Major Plaster Repair
+11269-1.jpg,3,0.6451215147972107,1534,196.0,8.36,18.0,pixels,High,Major Plaster Repair
+11269-1.jpg,4,0.6135988235473633,43,31.0,2.0,2.0,pixels,Low,Monitor
+11269-1.jpg,5,0.3293091654777527,45,31.0,2.18,4.0,pixels,Low,Monitor
+11269-1.jpg,6,0.279068261384964,4,4.0,2.0,2.0,pixels,Low,Monitor
+11269-2.jpg,1,0.5843522548675537,6249,658.0,9.46,18.0,pixels,High,Major Plaster Repair
+11269-2.jpg,2,0.5420724749565125,4394,689.0,6.58,18.0,pixels,Medium,Minor Plaster Repair
+11269-3.jpg,1,0.7118666172027588,8524,626.0,13.32,18.79,pixels,High,Major Plaster Repair
+11269-4.jpg,1,0.6439799070358276,9366,577.0,16.09,20.0,pixels,High,Major Plaster Repair
+11269-5.jpg,1,0.5760802030563354,9768,568.0,17.24,20.39,pixels,High,Major Plaster Repair
+11269-6.jpg,1,0.5117515921592712,9575,541.0,17.45,20.79,pixels,High,Major Plaster Repair
+11270-1.jpg,1,0.5521551370620728,1653,161.0,10.34,14.39,pixels,High,Major Plaster Repair
+11270-1.jpg,2,0.4890098571777344,237,30.0,6.86,10.39,pixels,Medium,Minor Plaster Repair
+11270-1.jpg,3,0.3242855370044708,1067,148.0,6.82,14.39,pixels,Medium,Minor Plaster Repair
+11270-1.jpg,4,0.28025737404823303,42,23.0,2.16,4.0,pixels,Low,Monitor
+11270-1.jpg,5,0.2753397524356842,387,57.0,5.93,13.18,pixels,Medium,Minor Plaster Repair
+11270-2.jpg,1,0.7285200357437134,3729,548.0,7.14,16.0,pixels,High,Major Plaster Repair
+11270-2.jpg,2,0.6733843684196472,479,89.0,5.28,10.0,pixels,Medium,Minor Plaster Repair
+11270-2.jpg,3,0.5035765767097473,869,100.0,8.6,12.79,pixels,High,Major Plaster Repair
+11271-1.jpg,1,0.7831755876541138,17540,580.0,39.89,95.54,pixels,High,Major Plaster Repair
+11271-2.jpg,1,0.6737179756164551,10576,466.0,23.14,38.0,pixels,High,Major Plaster Repair
+11271-3.jpg,1,0.6572935581207275,11374,537.0,21.37,52.0,pixels,High,Major Plaster Repair
+11271-3.jpg,2,0.31352177262306213,2386,121.0,17.54,30.36,pixels,High,Major Plaster Repair
+11271-4.jpg,1,0.8004928827285767,12055,496.0,24.01,46.76,pixels,High,Major Plaster Repair
+11271-5.jpg,1,0.8855221271514893,9494,509.0,18.92,27.18,pixels,High,Major Plaster Repair
+11271-6.jpg,1,0.7994670867919922,8919,478.0,18.67,25.98,pixels,High,Major Plaster Repair
+11275-1.jpg,1,0.6436744928359985,5631,508.0,11.06,30.36,pixels,High,Major Plaster Repair
+11275-2.jpg,1,0.732947051525116,6607,570.0,11.62,19.58,pixels,High,Major Plaster Repair
+11275-3.jpg,1,0.8516497015953064,9436,639.0,15.61,44.0,pixels,High,Major Plaster Repair
+11276-1.jpg,1,0.5367841124534607,3315,1103.0,3.6,10.0,pixels,Medium,Minor Plaster Repair
+11284-1.jpg,1,0.5706499814987183,1438,271.0,5.58,9.99,pixels,Medium,Minor Plaster Repair
+11284-1.jpg,2,0.3678971230983734,2446,492.0,5.07,9.99,pixels,Medium,Minor Plaster Repair
+11286-1.jpg,1,0.684546172618866,3664,403.0,9.12,15.59,pixels,High,Major Plaster Repair
+11286-1.jpg,2,0.5654469728469849,6604,628.0,10.08,21.19,pixels,High,Major Plaster Repair
+11286-2.jpg,1,0.5873234272003174,5792,623.0,9.17,16.79,pixels,High,Major Plaster Repair
+11286-2.jpg,2,0.31554362177848816,4390,460.0,8.96,13.18,pixels,High,Major Plaster Repair
+11286-3.jpg,1,0.40822333097457886,7340,635.0,11.08,22.39,pixels,High,Major Plaster Repair
+11286-3.jpg,2,0.37648120522499084,3939,420.0,9.25,14.0,pixels,High,Major Plaster Repair
+11289-1.jpg,1,0.9239393472671509,3046,295.0,10.6,14.39,pixels,High,Major Plaster Repair
+11289-1.jpg,2,0.8937382698059082,3558,293.0,11.75,20.38,pixels,High,Major Plaster Repair
+11289-1.jpg,3,0.28713637590408325,164,14.0,8.34,10.0,pixels,High,Major Plaster Repair
+11289-10.jpg,1,0.8261420726776123,4838,628.0,8.46,16.0,pixels,High,Major Plaster Repair
+11289-10.jpg,2,0.7870666980743408,568,83.0,6.7,9.99,pixels,Medium,Minor Plaster Repair
+11289-11.jpg,1,0.7812865376472473,1156,150.0,8.06,10.0,pixels,High,Major Plaster Repair
+11289-11.jpg,2,0.7228850722312927,3388,448.0,7.59,10.79,pixels,High,Major Plaster Repair
+11289-2.jpg,1,0.7514345049858093,5951,540.0,10.91,21.58,pixels,High,Major Plaster Repair
+11289-2.jpg,2,0.4551057815551758,414,47.0,8.94,12.0,pixels,High,Major Plaster Repair
+11289-2.jpg,3,0.2513219714164734,467,55.0,7.68,12.0,pixels,High,Major Plaster Repair
+11289-3.jpg,1,0.8551971316337585,4665,531.0,9.14,12.79,pixels,High,Major Plaster Repair
+11289-4.jpg,1,0.4175216853618622,5230,562.0,9.17,12.0,pixels,High,Major Plaster Repair
+11289-5.jpg,1,0.6541255116462708,5547,677.0,8.38,12.39,pixels,High,Major Plaster Repair
+11289-5.jpg,2,0.5102525949478149,2547,314.0,7.98,11.2,pixels,High,Major Plaster Repair
+11289-6.jpg,1,0.7555412650108337,9677,640.0,14.0,38.0,pixels,High,Major Plaster Repair
+11289-7.jpg,1,0.7109186053276062,10925,633.0,16.25,61.17,pixels,High,Major Plaster Repair
+11289-8.jpg,1,0.7237759232521057,4591,557.0,8.58,15.59,pixels,High,Major Plaster Repair
+11289-8.jpg,2,0.381612092256546,3131,356.0,10.8,30.0,pixels,High,Major Plaster Repair
+11289-8.jpg,3,0.3500874638557434,827,70.0,18.56,29.16,pixels,High,Major Plaster Repair
+11289-8.jpg,4,0.292009174823761,2013,238.0,8.54,10.79,pixels,High,Major Plaster Repair
+11289-9.jpg,1,0.7567896246910095,4565,563.0,8.37,10.79,pixels,High,Major Plaster Repair
+11294.jpg,1,0.6578012704849243,1154,509.0,2.88,6.0,pixels,Low,Monitor
+11294.jpg,2,0.5971687436103821,1966,656.0,3.36,6.39,pixels,Medium,Minor Plaster Repair
+11294.jpg,3,0.4129055440425873,74,34.0,2.62,4.0,pixels,Low,Monitor
+11294.jpg,4,0.38159850239753723,70,65.0,2.0,2.0,pixels,Low,Monitor
+11294.jpg,5,0.3365272581577301,316,91.0,3.56,4.39,pixels,Medium,Minor Plaster Repair
+11295.jpg,1,0.7860656380653381,2040,504.0,4.3,10.0,pixels,Medium,Minor Plaster Repair
+11295.jpg,2,0.7540889978408813,248,80.0,3.62,7.19,pixels,Medium,Minor Plaster Repair
+11295.jpg,3,0.29890429973602295,126,29.0,3.54,4.39,pixels,Medium,Minor Plaster Repair
+11296-1.jpg,1,0.8255847096443176,2952,383.0,7.77,11.59,pixels,High,Major Plaster Repair
+11296-1.jpg,2,0.7910973429679871,2434,296.0,8.43,11.2,pixels,High,Major Plaster Repair
+11296-10.jpg,1,0.8259375095367432,161,35.0,4.43,6.39,pixels,Medium,Minor Plaster Repair
+11296-10.jpg,2,0.6589905619621277,417,101.0,4.47,7.19,pixels,Medium,Minor Plaster Repair
+11296-10.jpg,3,0.6061075925827026,340,104.0,3.58,5.6,pixels,Medium,Minor Plaster Repair
+11296-10.jpg,4,0.5128089785575867,1560,321.0,5.12,8.39,pixels,Medium,Minor Plaster Repair
+11296-10.jpg,5,0.49516430497169495,69,29.0,2.57,4.39,pixels,Low,Monitor
+11296-10.jpg,6,0.40026530623435974,191,44.0,4.24,6.0,pixels,Medium,Minor Plaster Repair
+11296-10.jpg,7,0.263515442609787,207,42.0,5.96,10.39,pixels,Medium,Minor Plaster Repair
+11296-11.jpg,1,0.7116949558258057,4696,1443.0,3.8,12.39,pixels,Medium,Minor Plaster Repair
+11296-11.jpg,2,0.371122270822525,71,27.0,2.87,4.0,pixels,Low,Monitor
+11296-11.jpg,3,0.35853880643844604,25,16.0,2.1,2.8,pixels,Low,Monitor
+11296-11.jpg,4,0.32471922039985657,192,47.0,4.33,6.39,pixels,Medium,Minor Plaster Repair
+11296-12.jpg,1,0.8955264687538147,5437,744.0,7.73,12.79,pixels,High,Major Plaster Repair
+11296-13.jpg,1,0.665063202381134,6839,821.0,8.51,14.0,pixels,High,Major Plaster Repair
+11296-14.jpg,1,0.8096619844436646,6784,782.0,8.96,12.39,pixels,High,Major Plaster Repair
+11296-14.jpg,2,0.795967698097229,1036,115.0,8.84,11.2,pixels,High,Major Plaster Repair
+11296-14.jpg,3,0.5396915674209595,2049,226.0,8.84,11.59,pixels,High,Major Plaster Repair
+11296-14.jpg,4,0.258406400680542,126,53.0,2.72,4.39,pixels,Low,Monitor
+11296-15.jpg,1,0.6278886198997498,3800,560.0,7.1,11.59,pixels,High,Major Plaster Repair
+11296-15.jpg,2,0.4781039357185364,199,35.0,5.28,6.39,pixels,Medium,Minor Plaster Repair
+11296-15.jpg,3,0.4384291172027588,276,63.0,4.51,6.0,pixels,Medium,Minor Plaster Repair
+11296-15.jpg,4,0.3996827304363251,57,24.0,2.53,4.0,pixels,Low,Monitor
+11296-15.jpg,5,0.38914594054222107,6176,1135.0,6.15,24.0,pixels,Medium,Minor Plaster Repair
+11296-15.jpg,6,0.2869875729084015,259,36.0,6.49,8.4,pixels,Medium,Minor Plaster Repair
+11296-16.jpg,1,0.6827127933502197,1075,235.0,4.82,8.39,pixels,Medium,Minor Plaster Repair
+11296-16.jpg,2,0.6714003682136536,948,181.0,5.34,8.79,pixels,Medium,Minor Plaster Repair
+11296-16.jpg,3,0.6202785968780518,212,45.0,4.51,6.0,pixels,Medium,Minor Plaster Repair
+11296-16.jpg,4,0.5897447466850281,204,36.0,5.36,6.0,pixels,Medium,Minor Plaster Repair
+11296-16.jpg,5,0.5539416074752808,138,31.0,4.37,7.19,pixels,Medium,Minor Plaster Repair
+11296-16.jpg,6,0.37047481536865234,139,47.0,3.68,7.19,pixels,Medium,Minor Plaster Repair
+11296-16.jpg,7,0.3547188639640808,101,20.0,5.08,6.0,pixels,Medium,Minor Plaster Repair
+11296-16.jpg,8,0.3377177119255066,65,19.0,3.45,4.0,pixels,Medium,Minor Plaster Repair
+11296-16.jpg,9,0.25559642910957336,326,78.0,4.33,6.0,pixels,Medium,Minor Plaster Repair
+11296-17.jpg,1,0.6607394218444824,937,194.0,5.06,8.39,pixels,Medium,Minor Plaster Repair
+11296-17.jpg,2,0.5105627179145813,232,46.0,4.66,7.19,pixels,Medium,Minor Plaster Repair
+11296-17.jpg,3,0.45817646384239197,150,28.0,5.11,7.19,pixels,Medium,Minor Plaster Repair
+11296-18.jpg,1,0.6835933923721313,3063,664.0,5.11,12.79,pixels,Medium,Minor Plaster Repair
+11296-18.jpg,2,0.5539849996566772,271,75.0,3.85,6.39,pixels,Medium,Minor Plaster Repair
+11296-18.jpg,3,0.5003950595855713,69,42.0,2.08,2.8,pixels,Low,Monitor
+11296-18.jpg,4,0.39832422137260437,1960,410.0,5.57,12.79,pixels,Medium,Minor Plaster Repair
+11296-18.jpg,5,0.2690128684043884,370,105.0,3.63,6.0,pixels,Medium,Minor Plaster Repair
+11296-19.jpg,1,0.9154462814331055,2909,302.0,9.47,12.0,pixels,High,Major Plaster Repair
+11296-19.jpg,2,0.5552865266799927,238,41.0,5.77,8.0,pixels,Medium,Minor Plaster Repair
+11296-19.jpg,3,0.35423004627227783,137,13.0,7.08,8.0,pixels,High,Major Plaster Repair
+11296-2.jpg,1,0.8884073495864868,1969,257.0,8.28,11.59,pixels,High,Major Plaster Repair
+11296-2.jpg,2,0.7888279557228088,2948,364.0,8.03,12.0,pixels,High,Major Plaster Repair
+11296-20.jpg,1,0.6358961462974548,2649,363.0,7.26,10.0,pixels,High,Major Plaster Repair
+11296-20.jpg,2,0.430802583694458,902,116.0,7.79,10.0,pixels,High,Major Plaster Repair
+11296-20.jpg,3,0.2838554382324219,135,17.0,7.13,8.0,pixels,High,Major Plaster Repair
+11296-21.jpg,1,0.7796272039413452,3262,448.0,7.53,11.59,pixels,High,Major Plaster Repair
+11296-22.jpg,1,0.5530598759651184,2218,274.0,7.74,10.39,pixels,High,Major Plaster Repair
+11296-22.jpg,2,0.5411076545715332,688,139.0,4.8,7.19,pixels,Medium,Minor Plaster Repair
+11296-22.jpg,3,0.35760509967803955,148,36.0,3.88,5.6,pixels,Medium,Minor Plaster Repair
+11296-22.jpg,4,0.338581383228302,441,108.0,4.38,8.0,pixels,Medium,Minor Plaster Repair
+11296-22.jpg,5,0.27156898379325867,1200,139.0,8.35,10.39,pixels,High,Major Plaster Repair
+11296-23.jpg,1,0.6081339120864868,673,132.0,5.46,8.39,pixels,Medium,Minor Plaster Repair
+11296-23.jpg,2,0.481827050447464,2959,553.0,5.56,10.79,pixels,Medium,Minor Plaster Repair
+11296-23.jpg,3,0.3846386671066284,1176,211.0,5.84,8.39,pixels,Medium,Minor Plaster Repair
+11296-3.jpg,1,0.7422734498977661,6609,939.0,7.58,13.18,pixels,High,Major Plaster Repair
+11296-3.jpg,2,0.2733488380908966,192,32.0,5.51,8.0,pixels,Medium,Minor Plaster Repair
+11296-4.jpg,1,0.6098231077194214,3772,565.0,7.41,15.59,pixels,High,Major Plaster Repair
+11296-4.jpg,2,0.529747486114502,749,85.0,8.47,10.79,pixels,High,Major Plaster Repair
+11296-4.jpg,3,0.42780283093452454,2885,501.0,6.01,12.39,pixels,Medium,Minor Plaster Repair
+11296-5.jpg,1,0.7999082207679749,5672,652.0,8.98,14.0,pixels,High,Major Plaster Repair
+11296-5.jpg,2,0.4337095022201538,659,73.0,8.76,10.79,pixels,High,Major Plaster Repair
+11296-5.jpg,3,0.3577820062637329,674,97.0,6.88,9.99,pixels,Medium,Minor Plaster Repair
+11296-6.jpg,1,0.7349005341529846,3645,559.0,7.0,11.59,pixels,High,Major Plaster Repair
+11296-6.jpg,2,0.6507205367088318,258,55.0,5.05,8.0,pixels,Medium,Minor Plaster Repair
+11296-7.jpg,1,0.7388740181922913,4221,589.0,7.27,11.2,pixels,High,Major Plaster Repair
+11296-8.jpg,1,0.6798584461212158,4948,645.0,7.92,13.18,pixels,High,Major Plaster Repair
+11296-8.jpg,2,0.6463747024536133,164,40.0,4.14,6.39,pixels,Medium,Minor Plaster Repair
+11296-8.jpg,3,0.5229147672653198,78,29.0,2.69,4.0,pixels,Low,Monitor
+11296-9.jpg,1,0.6453039646148682,5566,823.0,7.03,13.18,pixels,High,Major Plaster Repair
+11296-9.jpg,2,0.4632973372936249,498,103.0,5.14,8.0,pixels,Medium,Minor Plaster Repair
+11296-9.jpg,3,0.37724769115448,478,92.0,4.99,8.4,pixels,Medium,Minor Plaster Repair
+11296-9.jpg,4,0.2799462080001831,49,28.0,2.0,2.0,pixels,Low,Monitor
+11300.jpg,1,0.5940737128257751,3807,541.0,6.98,20.79,pixels,Medium,Minor Plaster Repair
+11301-1.jpg,1,0.7582247853279114,22075,738.0,28.75,47.94,pixels,High,Major Plaster Repair
+11301-2.jpg,1,0.6993305087089539,27337,679.0,43.29,85.94,pixels,High,Major Plaster Repair
+11301-3.jpg,1,0.7995452284812927,31161,743.0,39.54,94.69,pixels,High,Major Plaster Repair
+11301-4.jpg,1,0.7036028504371643,23010,641.0,35.64,52.33,pixels,High,Major Plaster Repair
+11301-5.jpg,1,0.7300565838813782,24682,834.0,30.23,60.39,pixels,High,Major Plaster Repair
+11301-6.jpg,1,0.831060528755188,25337,766.0,33.09,59.92,pixels,High,Major Plaster Repair
+11302-1.jpg,1,0.8725275993347168,18510,407.0,43.01,56.0,pixels,High,Major Plaster Repair
+11302-1.jpg,2,0.511591374874115,54,52.0,2.02,2.8,pixels,Low,Monitor
+11302-2.jpg,1,0.8412657976150513,12524,326.0,36.94,58.0,pixels,High,Major Plaster Repair
+11302-2.jpg,2,0.6940549612045288,5278,109.0,34.44,57.12,pixels,High,Major Plaster Repair
+11302-2.jpg,3,0.5877087712287903,42,39.0,2.0,2.0,pixels,Low,Monitor
+11304.jpg,1,0.3363879323005676,3211,547.0,6.1,12.39,pixels,Medium,Minor Plaster Repair
+11305-1.jpg,1,0.6001337766647339,2609,362.0,7.32,12.79,pixels,High,Major Plaster Repair
+11305-1.jpg,2,0.5870130062103271,386,81.0,5.66,11.59,pixels,Medium,Minor Plaster Repair
+11305-1.jpg,3,0.46071478724479675,1309,159.0,8.16,12.79,pixels,High,Major Plaster Repair
+11305-1.jpg,4,0.29783549904823303,2030,276.0,7.33,14.0,pixels,High,Major Plaster Repair
+11305-2.jpg,1,0.7156926393508911,1669,227.0,7.53,19.99,pixels,High,Major Plaster Repair
+11305-2.jpg,2,0.6009320616722107,3485,642.0,5.76,13.18,pixels,Medium,Minor Plaster Repair
+11305-2.jpg,3,0.35377418994903564,1670,261.0,6.7,12.0,pixels,Medium,Minor Plaster Repair
+11308-1.jpg,1,0.7890278697013855,354,153.0,2.7,6.0,pixels,Low,Monitor
+11308-1.jpg,2,0.6781182885169983,2285,369.0,6.39,10.0,pixels,Medium,Minor Plaster Repair
+11308-1.jpg,3,0.5463761687278748,512,114.0,5.19,11.2,pixels,Medium,Minor Plaster Repair
+11308-1.jpg,4,0.3083083927631378,5155,178.0,30.11,53.94,pixels,High,Major Plaster Repair
+11308-2.jpg,1,0.7915917634963989,798,132.0,5.88,8.0,pixels,Medium,Minor Plaster Repair
+11308-2.jpg,2,0.7086658477783203,236,113.0,2.58,4.0,pixels,Low,Monitor
+11308-2.jpg,3,0.6516636610031128,1074,186.0,5.71,9.99,pixels,Medium,Minor Plaster Repair
+11308-2.jpg,4,0.5133013129234314,289,52.0,5.37,7.19,pixels,Medium,Minor Plaster Repair
+11308-2.jpg,5,0.42963945865631104,5170,206.0,29.3,53.93,pixels,High,Major Plaster Repair
+11308-2.jpg,6,0.3999427855014801,494,236.0,2.59,6.0,pixels,Low,Monitor
+11308-2.jpg,7,0.2758755385875702,46,10.0,3.04,4.39,pixels,Medium,Minor Plaster Repair
+11308-2.jpg,8,0.25007545948028564,62,13.0,3.97,4.39,pixels,Medium,Minor Plaster Repair
+11309-1.jpg,1,0.7227516174316406,5725,3173.0,2.61,8.39,pixels,Low,Monitor
+11309-1.jpg,2,0.5087557435035706,883,397.0,2.7,6.39,pixels,Low,Monitor
+11309-1.jpg,3,0.2715151309967041,323,146.0,2.58,6.0,pixels,Low,Monitor
+IMG109-1.jpg,1,0.42854586243629456,1331,317.0,4.32,8.0,pixels,Medium,Minor Plaster Repair
+IMG24-1.jpg,1,0.30347222089767456,106,68.0,2.18,4.0,pixels,Low,Monitor
+IMG24-2.jpg,1,0.4831398129463196,89,65.0,2.12,4.0,pixels,Low,Monitor
+IMG24-2.jpg,2,0.42722365260124207,263,188.0,2.07,4.0,pixels,Low,Monitor
+IMG24-2.jpg,3,0.38763266801834106,118,61.0,2.36,4.0,pixels,Low,Monitor
+IMG24-3.jpg,1,0.595662534236908,140,93.0,2.06,4.0,pixels,Low,Monitor
+IMG6-1.jpg,1,0.8047245740890503,6602,442.0,15.69,23.58,pixels,High,Major Plaster Repair
+IMG6-1.jpg,2,0.7855581045150757,1719,258.0,6.88,12.79,pixels,Medium,Minor Plaster Repair
+IMG6-1.jpg,3,0.5796557068824768,184,86.0,2.62,4.0,pixels,Low,Monitor
+IMG6-2.jpg,1,0.6513996124267578,7576,986.0,8.36,26.79,pixels,High,Major Plaster Repair
+IMG_5776-1.jpg,1,0.607687771320343,2797,297.0,9.37,19.18,pixels,High,Major Plaster Repair
+IMG_5776-1.jpg,2,0.4706863462924957,6712,527.0,13.26,40.75,pixels,High,Major Plaster Repair
+IMG_5776-2.jpg,1,0.5797044634819031,4157,373.0,10.46,23.58,pixels,High,Major Plaster Repair
+IMG_5778-1.jpg,1,0.7466965913772583,4024,441.0,9.0,13.18,pixels,High,Major Plaster Repair
+IMG_5778-1.jpg,2,0.34357258677482605,1074,113.0,9.3,12.79,pixels,High,Major Plaster Repair
+IMG_6469-1.jpg,1,0.643856406211853,3308,393.0,8.52,17.18,pixels,High,Major Plaster Repair
+IMG_6469-2.jpg,1,0.7234034538269043,5384,630.0,8.79,19.58,pixels,High,Major Plaster Repair
+IMG_6469-3.jpg,1,0.6158411502838135,3691,486.0,7.77,13.18,pixels,High,Major Plaster Repair
+IMG_6469-4.jpg,1,0.577545702457428,2907,383.0,7.59,19.18,pixels,High,Major Plaster Repair
+IMG_6469-4.jpg,2,0.40340089797973633,2835,388.0,7.43,16.8,pixels,High,Major Plaster Repair
+IMG_6469-4.jpg,3,0.31560587882995605,611,125.0,5.17,8.39,pixels,Medium,Minor Plaster Repair
+IMG_6469-5.jpg,1,0.6495059132575989,5942,573.0,10.34,21.58,pixels,High,Major Plaster Repair
+IMG_6469-6.jpg,1,0.6399373412132263,4101,468.0,8.82,15.18,pixels,High,Major Plaster Repair
+IMG_6469-7.jpg,1,0.867393434047699,4930,463.0,10.6,22.79,pixels,High,Major Plaster Repair
+IMG_6472-1.jpg,1,0.8215236663818359,8799,488.0,17.37,40.0,pixels,High,Major Plaster Repair
+IMG_6472-2.jpg,1,0.6959177851676941,7987,696.0,12.08,29.58,pixels,High,Major Plaster Repair
+IMG_6472-3.jpg,1,0.7740949392318726,4477,387.0,10.71,29.18,pixels,High,Major Plaster Repair
+IMG_6472-3.jpg,2,0.487251877784729,1106,141.0,8.08,12.0,pixels,High,Major Plaster Repair
+IMG_6472-4.jpg,1,0.8376048803329468,4399,464.0,9.36,15.18,pixels,High,Major Plaster Repair
+IMG_6472-5.jpg,1,0.7785781621932983,4230,453.0,9.35,16.0,pixels,High,Major Plaster Repair
+IMG_6472-6.jpg,1,0.7141661047935486,3563,397.0,9.19,17.18,pixels,High,Major Plaster Repair
+IMG_6472-7.jpg,1,0.6722227334976196,6629,752.0,8.65,27.58,pixels,High,Major Plaster Repair
+IMG_6472-7.jpg,2,0.4843932092189789,317,32.0,8.41,12.39,pixels,High,Major Plaster Repair
+IMG_6472-8.jpg,1,0.7396719455718994,5269,508.0,10.77,25.97,pixels,High,Major Plaster Repair
+IMG_6514-1.jpg,1,0.35465484857559204,4946,685.0,7.6,15.59,pixels,High,Major Plaster Repair
+IMG_6514-1.jpg,2,0.288124680519104,6481,802.0,8.05,18.0,pixels,High,Major Plaster Repair
+IMG_6514-2.jpg,1,0.45748287439346313,5093,646.0,8.19,25.59,pixels,High,Major Plaster Repair
+IMG_6514-2.jpg,2,0.3402283787727356,511,108.0,4.98,7.19,pixels,Medium,Minor Plaster Repair
+IMG_6514-2.jpg,3,0.2872716784477234,225,52.0,4.38,7.19,pixels,Medium,Minor Plaster Repair
+IMG_6514-3.jpg,1,0.711963415145874,1844,324.0,5.95,13.18,pixels,Medium,Minor Plaster Repair
+IMG_6514-3.jpg,2,0.4261690676212311,3596,615.0,6.35,16.8,pixels,Medium,Minor Plaster Repair
+IMG_6516-1.jpg,1,0.4960812032222748,8032,928.0,9.04,28.36,pixels,High,Major Plaster Repair
+IMG_6516-2.jpg,1,0.5850442051887512,4743,404.0,12.02,25.18,pixels,High,Major Plaster Repair
+IMG_6516-2.jpg,2,0.27535372972488403,403,35.0,9.2,11.59,pixels,High,Major Plaster Repair
+IMG_6516-2.jpg,3,0.27469438314437866,467,106.0,4.48,7.19,pixels,Medium,Minor Plaster Repair
+IMG_6516-2.jpg,4,0.25189220905303955,293,75.0,5.5,13.18,pixels,Medium,Minor Plaster Repair
+IMG_6516-3.jpg,1,0.45312219858169556,1376,206.0,6.6,11.59,pixels,Medium,Minor Plaster Repair
+IMG_6516-3.jpg,2,0.33978012204170227,800,122.0,7.14,14.0,pixels,High,Major Plaster Repair
+IMG_6516-3.jpg,3,0.306765615940094,1212,158.0,8.36,15.98,pixels,High,Major Plaster Repair
+IMG_6516-3.jpg,4,0.2780297100543976,439,92.0,4.81,8.0,pixels,Medium,Minor Plaster Repair
+IMG_6516-4.jpg,1,0.5731991529464722,4311,673.0,6.72,16.79,pixels,Medium,Minor Plaster Repair
+IMG_6516-4.jpg,2,0.3084024488925934,523,80.0,6.36,8.39,pixels,Medium,Minor Plaster Repair
+IMG_6516-4.jpg,3,0.3007128834724426,246,57.0,4.38,8.0,pixels,Medium,Minor Plaster Repair
+IMG_6516-4.jpg,4,0.28462618589401245,277,36.0,6.46,10.39,pixels,Medium,Minor Plaster Repair
+IMG_6522-1.jpg,1,0.5027986168861389,1826,183.0,9.41,17.18,pixels,High,Major Plaster Repair
+IMG_6522-1.jpg,2,0.3799644112586975,561,151.0,4.05,10.0,pixels,Medium,Minor Plaster Repair
+IMG_6522-1.jpg,3,0.287225604057312,258,35.0,5.81,8.0,pixels,Medium,Minor Plaster Repair
+IMG_6522-1.jpg,4,0.2788583040237427,481,109.0,4.51,8.0,pixels,Medium,Minor Plaster Repair
+IMG_6522-3.jpg,1,0.6711978316307068,4495,370.0,11.67,21.97,pixels,High,Major Plaster Repair
+IMG_6522-3.jpg,2,0.5056285858154297,600,72.0,7.75,12.0,pixels,High,Major Plaster Repair
+IMG_6522-3.jpg,3,0.48525360226631165,316,76.0,4.03,6.0,pixels,Medium,Minor Plaster Repair
+IMG_6526-1.jpg,1,0.621740460395813,712,196.0,3.87,8.39,pixels,Medium,Minor Plaster Repair
+IMG_6526-1.jpg,2,0.5151373744010925,1607,223.0,7.19,14.0,pixels,High,Major Plaster Repair
+IMG_6526-1.jpg,3,0.4671233296394348,557,69.0,7.25,12.0,pixels,High,Major Plaster Repair
+IMG_6526-1.jpg,4,0.3020471930503845,3384,1333.0,3.39,14.39,pixels,Medium,Minor Plaster Repair
+IMG_6526-2.jpg,1,0.6926572322845459,730,119.0,6.14,10.79,pixels,Medium,Minor Plaster Repair
+IMG_6526-2.jpg,2,0.6277235746383667,575,93.0,6.12,10.0,pixels,Medium,Minor Plaster Repair
+IMG_6526-2.jpg,3,0.41263383626937866,1071,134.0,8.39,12.79,pixels,High,Major Plaster Repair
+IMG_6526-3.jpg,1,0.44305193424224854,705,137.0,5.04,8.39,pixels,Medium,Minor Plaster Repair
+IMG_6526-4.jpg,1,0.5345035791397095,646,81.0,7.4,8.79,pixels,High,Major Plaster Repair
+IMG_6526-4.jpg,2,0.34731554985046387,1543,284.0,5.6,12.79,pixels,Medium,Minor Plaster Repair
+IMG_6526-4.jpg,3,0.27344685792922974,431,63.0,6.44,8.79,pixels,Medium,Minor Plaster Repair
+IMG_6533-3.jpg,1,0.36301353573799133,1035,125.0,9.15,19.99,pixels,High,Major Plaster Repair
+IMG_6533-3.jpg,2,0.28522640466690063,1555,129.0,10.55,19.58,pixels,High,Major Plaster Repair
+IMG_6536-1.jpg,1,0.6462801694869995,1499,114.0,12.37,21.18,pixels,High,Major Plaster Repair
+IMG_6536-1.jpg,2,0.6269577145576477,1281,94.0,11.97,15.98,pixels,High,Major Plaster Repair
+IMG_6536-1.jpg,3,0.5104743242263794,490,45.0,9.02,12.79,pixels,High,Major Plaster Repair
+IMG_6536-1.jpg,4,0.4956676661968231,625,59.0,9.51,13.18,pixels,High,Major Plaster Repair
+IMG_6536-1.jpg,5,0.2857345640659332,4513,295.0,14.21,26.0,pixels,High,Major Plaster Repair
+IMG_6536-2.jpg,1,0.6705187559127808,868,67.0,11.74,16.79,pixels,High,Major Plaster Repair
+IMG_6536-2.jpg,2,0.4144957363605499,432,37.0,9.88,12.0,pixels,High,Major Plaster Repair
+IMG_6536-2.jpg,3,0.352262943983078,718,68.0,9.19,14.0,pixels,High,Major Plaster Repair
+IMG_6536-2.jpg,4,0.31747108697891235,2499,235.0,10.36,17.19,pixels,High,Major Plaster Repair
+IMG_6536-2.jpg,5,0.2920845150947571,966,84.0,10.49,17.18,pixels,High,Major Plaster Repair
+IMG_6536-2.jpg,6,0.27088236808776855,1500,188.0,7.86,14.39,pixels,High,Major Plaster Repair
+IMG_6536-3.jpg,1,0.4432550072669983,6249,630.0,9.96,20.38,pixels,High,Major Plaster Repair
+IMG_6536-3.jpg,2,0.4358120560646057,3102,329.0,9.7,20.38,pixels,High,Major Plaster Repair
+IMG_6536-4.jpg,1,0.7931747436523438,1241,114.0,10.03,14.39,pixels,High,Major Plaster Repair
+IMG_6536-4.jpg,2,0.739759624004364,3274,283.0,10.89,14.79,pixels,High,Major Plaster Repair
+IMG_6536-5.jpg,1,0.5680427551269531,6768,605.0,11.66,27.18,pixels,High,Major Plaster Repair
+IMG_6536-5.jpg,2,0.4521182179450989,371,134.0,3.22,8.39,pixels,Medium,Minor Plaster Repair
+IMG_6536-5.jpg,3,0.381561279296875,2037,236.0,9.77,18.0,pixels,High,Major Plaster Repair
+IMG_6536-5.jpg,4,0.33591023087501526,6536,855.0,8.21,20.0,pixels,High,Major Plaster Repair
+IMG_6536-7.jpg,1,0.5196910500526428,314,48.0,5.98,8.0,pixels,Medium,Minor Plaster Repair
+IMG_6536-7.jpg,2,0.45071905851364136,292,54.0,5.22,8.0,pixels,Medium,Minor Plaster Repair
+IMG_6536-7.jpg,3,0.2972134053707123,189,36.0,4.85,8.0,pixels,Medium,Minor Plaster Repair
+IMG_6536-7.jpg,4,0.27624738216400146,513,128.0,3.91,8.0,pixels,Medium,Minor Plaster Repair
+IMG_6536-7.jpg,5,0.2586836516857147,1301,267.0,5.09,8.79,pixels,Medium,Minor Plaster Repair
+IMG_6537-1.jpg,1,0.5380174517631531,3870,720.0,5.79,13.18,pixels,Medium,Minor Plaster Repair
+IMG_6537-1.jpg,2,0.4884161651134491,3133,431.0,7.14,14.0,pixels,High,Major Plaster Repair
+IMG_6537-2.jpg,1,0.7199949622154236,3744,390.0,9.71,21.18,pixels,High,Major Plaster Repair
+IMG_6537-2.jpg,2,0.3514661192893982,1146,132.0,8.95,13.18,pixels,High,Major Plaster Repair
+IMG_6537-2.jpg,3,0.29547998309135437,294,46.0,5.67,7.19,pixels,Medium,Minor Plaster Repair
+IMG_6537-2.jpg,4,0.2932747006416321,583,106.0,5.54,9.99,pixels,Medium,Minor Plaster Repair
+IMG_6537-3.jpg,1,0.5589941740036011,4635,771.0,6.4,14.0,pixels,Medium,Minor Plaster Repair
+IMG_6537-3.jpg,2,0.41128113865852356,415,54.0,7.51,9.99,pixels,High,Major Plaster Repair
+IMG_6537-3.jpg,3,0.2565692365169525,1176,151.0,7.94,10.79,pixels,High,Major Plaster Repair
+IMG_6537-4.jpg,1,0.38299357891082764,6061,578.0,10.01,16.0,pixels,High,Major Plaster Repair
+IMG_6537-5.jpg,1,0.6120536923408508,4665,591.0,8.1,15.59,pixels,High,Major Plaster Repair
+IMG_6537-5.jpg,2,0.47100830078125,637,91.0,7.32,12.0,pixels,High,Major Plaster Repair
+IMG_6537-5.jpg,3,0.3786343038082123,6402,679.0,9.61,20.38,pixels,High,Major Plaster Repair
+IMG_6537-5.jpg,4,0.2539134919643402,269,31.0,7.54,9.99,pixels,High,Major Plaster Repair
+IMG_6538-1.jpg,1,0.28958550095558167,219,103.0,2.7,4.39,pixels,Low,Monitor
+IMG_6538-1.jpg,2,0.25806012749671936,152,50.0,3.02,4.39,pixels,Medium,Minor Plaster Repair
+IMG_6538-3.jpg,1,0.5763245820999146,254,87.0,3.0,4.39,pixels,Medium,Minor Plaster Repair
+IMG_6538-3.jpg,2,0.29382023215293884,1101,719.0,2.26,8.0,pixels,Low,Monitor
+IMG_6542-1.jpg,1,0.4084850549697876,4961,594.0,8.39,12.79,pixels,High,Major Plaster Repair
+IMG_6542-1.jpg,2,0.391169011592865,35,23.0,2.07,2.8,pixels,Low,Monitor
+IMG_6542-2.jpg,1,0.379692405462265,4337,517.0,8.29,17.58,pixels,High,Major Plaster Repair
+IMG_6542-2.jpg,2,0.34039974212646484,5913,538.0,10.73,28.36,pixels,High,Major Plaster Repair
+IMG_6542-3.jpg,1,0.8098008632659912,3357,466.0,7.22,11.59,pixels,High,Major Plaster Repair
+IMG_6542-4.jpg,1,0.6847204566001892,6421,475.0,13.31,27.57,pixels,High,Major Plaster Repair
+IMG_6542-5.jpg,1,0.6754673719406128,2979,455.0,6.7,12.39,pixels,Medium,Minor Plaster Repair
+IMG_6542-7.jpg,1,0.4884253144264221,2711,555.0,5.18,8.0,pixels,Medium,Minor Plaster Repair
+IMG_6544-1.jpg,1,0.601071834564209,6735,511.0,12.38,21.97,pixels,High,Major Plaster Repair
+IMG_6544-2.jpg,1,0.47230473160743713,12191,584.0,20.6,29.16,pixels,High,Major Plaster Repair
+IMG_6544-3.jpg,1,0.5575746297836304,11571,520.0,20.87,37.95,pixels,High,Major Plaster Repair
+IMG_6544-4.jpg,1,0.4920589327812195,10090,941.0,11.02,28.39,pixels,High,Major Plaster Repair

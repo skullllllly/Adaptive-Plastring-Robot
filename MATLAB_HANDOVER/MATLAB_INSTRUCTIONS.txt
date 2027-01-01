@@ -1,0 +1,62 @@
+﻿ADAPTIVE PLASTERING ROBOT
+MATLAB + SIMULINK HANDOVER
+
+1. Open MATLAB.
+
+2. Set the Current Folder to MATLAB_HANDOVER.
+
+3. Run:
+   load_robot_input
+
+4. Verify the workspace variables:
+   robotData
+   robotDefects
+   robotTable
+
+5. Check that JSON and CSV contain matching records.
+
+SIMULINK INTEGRATION:
+
+The imported data is the input to the next integration stage.
+
+Recommended workflow:
+
+Camera / Image Input
+        |
+        v
+Image Processing
+        |
+        v
+YOLO11 Segmentation Results
+        |
+        v
+Defect Measurements
+        |
+        v
+Repair Decision
+        |
+        v
+Calibration and Coordinate Transformation
+        |
+        v
+Robot Motion Planning
+        |
+        v
+Safety Validation
+        |
+        v
+Simulink Robot Controller
+
+IMPORTANT ENGINEERING NOTES:
+
+- Current crack measurements are in pixels.
+- Pixel measurements must be calibrated into physical units.
+- Camera-to-robot coordinate transformation is required.
+- Robot dimensions and joint limits must be defined.
+- Repair decisions must be converted into validated
+  robot actions before actuator commands are issued.
+- Test the Simulink model in simulation before hardware.
+- Never send unverified commands to physical actuators.
+
+The package contains data and an import script.
+It does not yet contain a calibrated robot controller.
